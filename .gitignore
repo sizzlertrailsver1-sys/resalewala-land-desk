@@ -1,8 +1,4 @@
-node_modules
-dist
-dist-ssr
-*.local
-*.tsbuildinfo
-.DS_Store
+data/
 .env
-.env.*
+node_modules/
+.DS_Store
