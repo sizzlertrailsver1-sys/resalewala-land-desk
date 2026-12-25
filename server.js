@@ -396,6 +396,7 @@ const META = {
   '/tools': ['Land calculators: guntha, stamp duty, eligibility | Resalewala', 'Convert acres and guntha, estimate stamp duty and check whether you can buy farm land in Maharashtra.'],
   '/insights': ['Maharashtra land market facts | Resalewala', 'Published land price and infrastructure facts, with sources.'],
   '/nri': ['Buying land from overseas | Resalewala', 'How Indians living abroad can view and buy land in Maharashtra.'],
+  '/login': ['Sign in | Resalewala', 'Open the sign-in page for your land seller, developer, vendor, landowner or Land Desk account.'],
   '/track': ['Track your request | Resalewala', 'See where your enquiry, visit or listing has reached.'],
   '/saved': ['Saved land | Resalewala', 'Compare the land you have saved.'], '/desk': ['Land Desk | Resalewala', 'Staff sign-in.'],
   '/privacy': ['Privacy | Resalewala', 'What we collect and how we use it.'], '/terms': ['Terms | Resalewala', 'Terms for using resalewala.com.']
